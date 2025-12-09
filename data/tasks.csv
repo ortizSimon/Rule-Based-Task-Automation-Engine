@@ -1,0 +1,12 @@
+id,task_name,amount,category,status,assigned_to,priority
+1,Process Payment,1500,finance,pending,,NORMAL
+2,Handle Support Ticket,500,support,in_progress,,NORMAL
+3,Review Document,200,admin,completed,,NORMAL
+4,Urgent Payment,2500,finance,pending,,NORMAL
+5,Customer Inquiry,300,support,pending,,NORMAL
+6,Data Backup,100,admin,completed,,NORMAL
+7,High Value Transaction,3500,finance,pending,,NORMAL
+8,Support Request,150,support,in_progress,,NORMAL
+9,Monthly Report,800,admin,pending,,NORMAL
+10,Critical Payment,5000,finance,pending,,NORMAL
+
